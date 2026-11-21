@@ -1,28 +1,7 @@
 {
-  "generatedAt": "2026-11-18T01:13:48.789Z",
+  "generatedAt": "2026-11-21T21:55:55.331Z",
   "calendar": "Trail Life Troop PA-1997 Events",
   "events": [
-    {
-      "id": "fep0dra080t8pmb9rv835cjlc0",
-      "title": "PA-1997 | Operation Christmas Child Packing",
-      "displayTitle": "Operation Christmas Child Packing",
-      "isMeeting": false,
-      "tentative": false,
-      "cancelled": false,
-      "allDay": false,
-      "date": "2026-11-21",
-      "endDate": "2026-11-21",
-      "startTime": "09:00",
-      "endTime": "12:00",
-      "location": "Stillwater Christian Church",
-      "description": "<p>Operation Christmas Child packing event, led by Steph. Approved time: 9:00\na.m.–12:00 p.m.</p>\n<p>Hit the Trail</p>",
-      "firstParagraph": "Operation Christmas Child packing event, led by Steph. Approved time: 9:00\na.m.–12:00 p.m.",
-      "poster": {
-        "fileId": "1zKFC6hiHwTZePykhcJYzDyg-Ke_SCMXi",
-        "filename": "Operation Christmas Child - APPROVED.png"
-      },
-      "updated": "2026-10-01T03:48:01.164Z"
-    },
     {
       "id": "nbir3hpccbhtcohmqlec46apts",
       "title": "PA-1997 Meeting | Life Skills — Core #5: Stewardship",
