@@ -1,28 +1,7 @@
 {
-  "generatedAt": "2026-12-02T17:53:28.922Z",
+  "generatedAt": "2026-12-06T00:38:00.419Z",
   "calendar": "Trail Life Troop PA-1997 Events",
   "events": [
-    {
-      "id": "nfqpm3tnk9t6ptihs39uc8oakg",
-      "title": "PA-1997 | Iron Trail Chef & Christmas Party",
-      "displayTitle": "Iron Trail Chef & Christmas Party",
-      "isMeeting": false,
-      "tentative": false,
-      "cancelled": false,
-      "allDay": false,
-      "date": "2026-12-05",
-      "endDate": "2026-12-05",
-      "startTime": "17:00",
-      "endTime": "19:30",
-      "location": "Living Word Baptist Church, Sweet Valley, PA",
-      "description": "<p>Approved date and time: Saturday, December 5, 5:00–7:30 p.m. Iron Trail Chef\ncooking event and troop Christmas party. Recruit a limited number of judges\nfrom both churches and through Facebook. Judge limit, food budget and final\npatrol format TBD. Judge inquiries/contact: tltrooppa1997@gmail.com.</p>\n<p>Hit the Trail</p>",
-      "firstParagraph": "Approved date and time: Saturday, December 5, 5:00–7:30 p.m. Iron Trail Chef\ncooking event and troop Christmas party. Recruit a limited number of judges\nfrom both churches and through Facebook. Judge limit, food budget a",
-      "poster": {
-        "fileId": "19F2udncvoVjZ8a3Ipph8ib9vq1f7WA9J",
-        "filename": "Iron Trail Chef Dutch Oven Showdown.png"
-      },
-      "updated": "2026-10-01T03:48:02.134Z"
-    },
     {
       "id": "otd6eoue4nrl4pk41spm5m9uck",
       "title": "PA-1997 Meeting | Life Skills — Core #6: Manners",
